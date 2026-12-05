@@ -33,4 +33,4 @@ Di luar lingkup rilis pertama: integrasi pembayaran digital pihak ketiga dan apl
 1. Clone repositori: `git clone <url-repo>`
 2. Masuk ke folder proyek: `cd uts-kantinkita-24312087`
 3. Buka dokumentasi di folder `docs/` untuk memahami kebutuhan proyek.
-4. Lihat tab **Issues** di GitHub untuk daftar fitur yang direncanakan.
+4. Lihat tab **Issues** di GitHub untuk daftar fitur yang direncanakan
